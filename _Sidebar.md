@@ -1,7 +1,6 @@
 [![](images/nyle-canvas_logo.png)](.)
 * 概要
   * [特徴](Feature)
-  * [インストール方法]
   * [エディタの使い方](Usage)
   * [動作環境](Environment)
 * [エディタ実行](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-Try%20it!-orange.svg)
