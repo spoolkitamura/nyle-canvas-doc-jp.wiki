@@ -4,7 +4,7 @@
   * [インストール方法]
   * [エディタの使い方](Usage)
   * [動作環境](Environment)
-* [エディタ](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-%E6%BA%96%E5%82%99%E4%B8%AD-orange.svg)
+* [エディタ](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-Try-it!-orange.svg)
 * [サンプルプログラム集](https://spoolkitamura.github.io/nyle-canvas/dev/samples/)
 * [APIリファレンス](API-Reference)
 * 補足資料(Appendix)
