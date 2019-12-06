@@ -11,15 +11,13 @@
 |6|[load_image](load_image)|画像ファイルの読込み||
 |7|[load_image_tiles](load_image_tiles)|画像ファイルの読込み|m×n個のピースに分割|
 |8|[draw_image](draw_image)|画像の表示||
-|9|[save_image](save_image)|画像ファイルへの保存||
-|10|[pixel](pixel)|指定座標の色情報を取得||
-|11|[pixel?](pixel-)|指定座標の色判定||
-|12|[clear](clear)|描画内容のクリア||
-|13|[translate](translate)|座標系の移動||
-|14|[rotate](rotate)|座標系の回転||
-|15|[scale](scale)|座標系の拡大/縮小||
-|16|[save](save)|現在の座標系の状態を保持||
-|17|[layer](layer)|レイヤーの作成||
+|9|[pixel](pixel)|指定座標の色情報を取得||
+|10|[pixel?](pixel-)|指定座標の色判定||
+|11|[clear](clear)|描画内容のクリア||
+|12|[translate](translate)|座標系の移動||
+|13|[rotate](rotate)|座標系の回転||
+|14|[scale](scale)|座標系の拡大/縮小||
+|15|[save](save)|現在の座標系の状態を保持||
 
 ---
 
@@ -37,11 +35,9 @@
 |8|[key_down?](key_down-)|キーが押されているかどうかの判定||
 |9|[key_press?](key_press-)|キーが押された瞬間かどうかの判定||
 |10|[key_release?](key_release-)|キーが放された瞬間かどうかの判定||
-|11|[mask_control?](mask_control-)|[Ctrl]キーが押されているかどうかの判定||
-|12|[mask_shift?](mask_shift-)|[Shift]キーが押されているかどうかの判定||
-|13|[cursor_x](cursor_x)|左右カーソルキーの押下状態を取得|
-|14|[cursor_y](cursor_y)|上下カーソルキーの押下状態を取得|
-|15|[running_time](running_time)|経過時間の取得||
+|11|[cursor_x](cursor_x)|左右カーソルキーの押下状態を取得|
+|12|[cursor_y](cursor_y)|上下カーソルキーの押下状態を取得|
+|13|[running_time](running_time)|経過時間の取得||
 
 ---
 
@@ -49,11 +45,8 @@
 
 ||メソッド|概要|備考|
 |:--:|:--|:--|:--|
-|1|[cr](cr)|CairoContextの取得||
-|2|[main](main)|Nyleアプリケーションの開始||
-|3|[quit](quit)|Nyleアプリケーションの終了||
-|4|[create_screen](create_screen)|スクリーンオブジェクトの生成||
-|5|[create_frame](create_frame)|フレームオブジェクトの生成||
+|1|[cr](cr)|CanvasContextの取得||
+|2|[create_screen](create_screen)|スクリーンオブジェクトの生成||
 
 ---
 
