@@ -5,7 +5,7 @@
   * [使い方](Usage)
   * [動作環境](Environment)
   * [履歴](History)
-* サンプルプログラム紹介
+* サンプルプログラム集(https://spoolkitamura.github.io/nyle-canvas/dev/samples/)
   * [実行方法](Samples)
   * [Basic](Samples#basic)
   * [Application](Samples#application)
