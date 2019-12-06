@@ -2,6 +2,7 @@
 
 |シンボル|マウスボタン|
 |:--|:--|
-|:MOUSE_L &nbsp;&nbsp; or :L|左ボタン|
-|:MOUSE_M &nbsp;&nbsp; or :M|中ボタン|
-|:MOUSE_R &nbsp;&nbsp; or :R|右ボタン|
+|:L|左ボタン|
+|:M|中ボタン|
+|:R|右ボタン|
+

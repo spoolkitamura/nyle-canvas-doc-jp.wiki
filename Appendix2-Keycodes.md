@@ -11,8 +11,8 @@
 |:UP|上カーソル|
 |:RIGHT|右カーソル|
 |:DOWN|下カーソル|
-|:PAGEUP &nbsp;&nbsp; or :PAGE_UP|ページアップ|
-|:PAGEDOWN &nbsp;&nbsp; or :PAGE_DOWN|ページダウン|
+|:PAGEUP|ページアップ|
+|:PAGEDOWN|ページダウン|
 |:INSERT|挿入|
 |:DELETE|削除|
 |:HOME|ホーム|

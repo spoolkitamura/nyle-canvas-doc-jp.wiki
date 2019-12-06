@@ -143,5 +143,3 @@
 |:DIMGRAY|![](https://placehold.it/48x20/696969/?text=+)|#696969|
 |:BLACK|![](https://placehold.it/48x20/000000/?text=+)|#000000|
 
-&nbsp; &nbsp;
-
