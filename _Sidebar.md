@@ -1,11 +1,9 @@
 [![](images/nyle-canvas_logo.png)](.)
 * 概要
   * [特徴](Feature)
-  * [インストール方法](Installation)
-  * [使い方](Usage)
+  * [インストール方法]
+  * [エディタの使い方](Usage)
   * [動作環境](Environment)
-  * [履歴](History)
-* [エディタの使い方]
 * [エディタ](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html)
 * [サンプルプログラム集](https://spoolkitamura.github.io/nyle-canvas/dev/samples/)
 * [APIリファレンス](API-Reference)
