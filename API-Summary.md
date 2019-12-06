@@ -48,20 +48,3 @@
 |1|[cr](cr)|CanvasContextの取得||
 |2|[create_screen](create_screen)|スクリーンオブジェクトの生成||
 
----
-
-### 4. Nyleモジュール内のクラス
-
-||クラス|概要|備考|
-|:--:|:--|:--|:--|
-|1|[Nyle::Screen](Nyle-Screen)|スクリーンクラス||
-|2|[Nyle::Frame](Nyle-Frame)|フレームクラス|Nyle::Screen制御用|
-
----
-
-### 5. Nyleモジュールから参照される環境変数
-
-||環境変数|概要|備考|
-|:--:|:--|:--|:--|
-|1|[NYLE_INTERVAL](NYLE_INTERVAL)|画面描画の時間間隔||
-
