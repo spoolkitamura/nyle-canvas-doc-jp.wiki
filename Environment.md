@@ -5,8 +5,8 @@ Nyleは下記の環境での動作を確認しています。
 
 |OS|Browser|
 |:--|:--|
-|Windows|Chrome<br>Firefox<br>Edge|
-|macOS|Chrome<br>Firefox<br>Safari|
-|Linux|Chrome<br>Firefox|
+|Windows|Chrome / Firefox / Edge|
+|macOS|Chrome / Firefox / Safari|
+|Linux|Chrome / Firefox|
 
 &nbsp;
