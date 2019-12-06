@@ -4,8 +4,8 @@
   * [インストール方法]
   * [エディタの使い方](Usage)
   * [動作環境](Environment)
-* [エディタ](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-Try%20it!-orange.svg)
-* [サンプルプログラム集](https://spoolkitamura.github.io/nyle-canvas/dev/samples/) ![](https://img.shields.io/badge/-See%20also!-orange.svg)
+* [エディタ実行](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-Try%20it!-orange.svg)
+* [サンプルプログラム集](https://spoolkitamura.github.io/nyle-canvas/dev/samples/)
 * [APIリファレンス](API-Reference)
 * 補足資料(Appendix)
   * [マウスボタン定義](Appendix1-MouseButtons)
