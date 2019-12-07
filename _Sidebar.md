@@ -1,10 +1,10 @@
 [![](images/nyle-canvas_logo.png)](.)
 * 概要
   * [特徴](Feature)
-  * [エディタの使い方](Usage)
   * [動作環境](Environment)
-* [エディタ実行](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-Try%20it!-orange.svg)
 * [サンプルプログラム集](https://spoolkitamura.github.io/nyle-canvas/dev/samples/)
+* [エディタの使い方](Usage)
+* [エディタ実行](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-Try%20it!-orange.svg)
 * [APIリファレンス](API-Reference)
 * 補足資料(Appendix)
   * [マウスボタン定義](Appendix1-MouseButtons)

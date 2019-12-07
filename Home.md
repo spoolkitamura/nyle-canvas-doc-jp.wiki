@@ -5,13 +5,14 @@
 HTML5の Canvas APIをベースにした Ruby用のグラフィックライブラリと  
 ブラウザ上で動作するプログラミングエディタを組み合わせたツールです。  
 
-プログラムの編集、実行、保存、読込みなどの一連の作業はすべて  
+プログラムの編集、実行、保存、読込みなどの一連の作業がすべて  
 ブラウザ上で可能なので、インターネットに接続できる環境さえあれば  
 いつでもどこでも手軽に Rubyによるプログラミングを体験することができます。  
 
 ---
 
 * [サンプルプログラム集](https://spoolkitamura.github.io/nyle-canvas/dev/samples/)
+* [エディタの使い方](Usage)
 * [エディタ実行](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-Try%20it!-orange.svg)
 
 ---
