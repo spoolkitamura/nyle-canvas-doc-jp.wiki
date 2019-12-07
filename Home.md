@@ -1,25 +1,29 @@
 はじめに
 ========
 
-Nyle-canvasは、Ruby(Opal)と HTML5の Canvasをベースにしたグラフィックライブラリと
-ブラウザ上でのプログラミング環境をひとつに合わせたツールです。
+Nyle-canvasは、HTML5の Canvas APIをベースにした Ruby用のグラフィックライブラリと  
+ブラウザ上で動作するプログラミングエディタを組み合わせたツールです。  
 
-手間の掛かる環境構築は不要で、ブラウザさえあれば手軽にプログラミングを始めることができます。
+カジュアルなゲームの作成やシミュレーション結果の可視化など、  
+グラフィック処理を含むようなプログラミングをブラウザだけで  
+容易におこなうことができます。  
+
+また、プログラムの編集、実行、保存、読込みなどの一連の作業はすべて  
+ブラウザ上で可能なので、インターネットに接続できる環境さえあれば  
+いつでもどこでも手軽に Rubyによるプログラミングを体験することができます。  
 
 ---
 描画例
 
-![](images/home2.png)
+![](images/home_01.png)
 
 &nbsp;
 
-![](images/home3.png)
+![](images/home_02.png)
 
 &nbsp;
 
 ![](images/home1.png)
-
-###### &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;画像提供: (c)2016 NISHIDA Ryota - [http://dev.eyln.com](http://dev.eyln.com) (zlib License)
 
 ---
 
