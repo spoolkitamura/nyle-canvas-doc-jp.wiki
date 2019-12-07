@@ -5,7 +5,8 @@
 
 ### 初期画面
 
-ブラウザを起動し、「[https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html)」を開いてください。  
+ブラウザを起動し  
+「[https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html)」を開いてください。  
 下図のような Nyle-canvas用のエディタが表示されます。
 
 ![](images/usage_a01.png)
@@ -28,34 +29,47 @@
 ![](images/usage_a03.png)
 
 新しいタブが開き、プログラムの実行画面が表示されます。
-
-&nbsp;
+(この例では、マウスポインタの位置に応じて青色の円が動きます)
 
 ![](images/usage_a04.png)
 
 &nbsp;
 
+### プログラムの保存(ダウンロード)
+
+エディタ左上の「保存(ダウンロード)」ボタンを押してください。
+
 ![](images/usage_a05.png)
 
-&nbsp;
+確認のダイアログ(ブラウザによって画面は異なります)が表示されるので、  
+[OK]ボタンを押してください。
 
 ![](images/usage_a06.png)
 
-&nbsp;
+指定した場所(ブラウザや設定内容によって挙動は異なります)に  
+HTMLファイルとしてプログラムが保存されます。
+
+※デフォルトのファイル名は「rb_<yyyymmdd>_<hhmmss>.html」になります。
 
 ![](images/usage_a07.png)
 
 &nbsp;
 
-![](images/usage_a08.png)
+### プログラムの読込み
 
-&nbsp;
+読込む HTMLファイルを、エディタの画面内にドラッグ＆ドロップしてください。
+
+![](images/usage_a07.png)
+
+確認のダイアログ(ブラウザによって画面は異なります)が表示されるので、  
+[OK]ボタンを押してください。
 
 ![](images/usage_a09.png)
 
 &nbsp;
 
-![](images/usage_a10.png)
+※以降の操作は、上記の「編集、実行、保存、読込み」の繰り返しになります。
+
 
 &nbsp;
 
