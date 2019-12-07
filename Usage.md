@@ -1,35 +1,33 @@
-使い方
-======
+エディタの使い方
+================
 
-Nyleを使用する際には、プログラムの冒頭に下記のコードを記述して requreしてください。  
+## 基本的な操作
 
-~~~
-require 'nyle'
-~~~
+### 初期画面
 
-&nbsp;
-
-提供されるメソッドなどの詳細は [API一覧](API-Summary)および  
-リンク先の各メソッドの説明を参照してください。  
-
-また、  
-チュートリアル([基本的なコーディング](Tutorial-A)、[画像ファイルの扱い](Tutorial-B))  
-[ヒント集(Tips)](Tips)  
-[サンプルプログラム紹介](Samples)  
-などの情報もあわせて参考にしてください。
-
-&nbsp;
-
+ブラウザを起動し、「[https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html)」を開いてください。  
+下図のような Nyle-canvas用のエディタが表示されます。
 
 ![](images/usage_a01.png)
 
 &nbsp;
 
+### プログラムの入力
+
+簡単なサンプルとして、「def s.draw～end」のブロックの間に、  
+「Nyle.draw(Nyle.mouse_x, Nyle.mouse_y, 100, {color: :BLUE})」と入力してください。  
+
 ![](images/usage_a02.png)
 
 &nbsp;
 
+### プログラムの実行
+
+エディタの左上にある「実行」ボタンを押してください。
+
 ![](images/usage_a03.png)
+
+新しいタブが開き、プログラムの実行画面が表示されます。
 
 &nbsp;
 
