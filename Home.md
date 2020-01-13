@@ -16,15 +16,17 @@ HTML5の Canvas APIをベースにした Ruby用のグラフィックライブ�
 * [エディタ起動](https://spoolkitamura.github.io/nyle-canvas/dev/nyle-canvas.html) ![](https://img.shields.io/badge/-Try%20it!-orange.svg)
 
 ---
-Nyle-canvasによるプログラミングのイメージ
+### Nyle-canvasによるプログラミングのイメージ(例１)
 
 ![](images/top_intro.gif)
+
+### Nyle-canvasによるプログラミングのイメージ(例１)
 
 ![](images/top_edit.gif)
 
 &nbsp;
 
-Nyle-canvasによるワークフロー
+### Nyle-canvasによるワークフロー
 
 ![](images/top_workflow.png)
 
