@@ -18,29 +18,20 @@ HTML5の Canvas APIをベースにした Ruby用のグラフィックライブ�
 ---
 ### Nyle-canvasによるプログラミングのイメージ(例１)
 
-![](images/top_intro.gif)
+|![](images/top_intro.gif)|
+|:-:|
 
-### Nyle-canvasによるプログラミングのイメージ(例１)
+### Nyle-canvasによるプログラミングのイメージ(例２)
 
-![](images/top_edit.gif)
-
-&nbsp;
-
-### Nyle-canvasによるワークフロー
-
-![](images/top_workflow.png)
+|![](images/top_edit.gif)|
+|:-:|
 
 &nbsp;
 
-プログラム編集イメージ
+### Nyle-canvasを用いたワークフロー
 
-![](images/home_01.png)
-
-&nbsp;
-
-プログラム実行イメージ
-
-![](images/home_02.png)
+|![](images/top_workflow.png)|
+|:-:|
 
 ---
 
