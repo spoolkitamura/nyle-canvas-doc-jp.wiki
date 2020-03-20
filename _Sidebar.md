@@ -1,4 +1,4 @@
-[![](images/nyle-canvas_logo.png)](.)
+[![](images/nyle-canvas_logo.png)](https://spoolkitamura.github.io/nyle-canvas/)
 <!--
 * 概要
   * [特徴](Feature)
