@@ -1,4 +1,5 @@
 [![](images/nyle-canvas_logo.png)](.)
+<!--
 * 概要
   * [特徴](Feature)
   * [動作環境](Environment)
@@ -44,4 +45,5 @@
   * [キー定義](Appendix2-Keycodes)
   * [カラー定義](Appendix3-Colors)
   * [おもなフォント名](Appendix4-Fonts)
+-->
 

@@ -11,7 +11,7 @@ HTML5の Canvas APIをベースにした Ruby用のグラフィックライブ�
 
 ---
 
-* [2020/3/15 新版リリース](https://spoolkitamura.github.io/nyle-canvas/) (ドキュメントを含めてサイトを移動) ![](https://img.shields.io/badge/-Try%20it!-orange.svg)
+* ![](https://img.shields.io/badge/-Try%20it!-orange.svg) [2020/3/15 新版リリース](https://spoolkitamura.github.io/nyle-canvas/) (ドキュメントを含めてサイトを移動) 
 
 <!--
 * [サンプルプログラム集](https://spoolkitamura.github.io/nyle-canvas/dev/samples/)
